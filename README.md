@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+I'm Diana, an engineer focused in sustainability and media/tech preservation. 
+
+Fun Facts:
+- I design packaging for media that does not have a physical release (such as digital exclusive content)
+- I talk a lot about movies (Follow Me On Letterbox)
+- During college I interned in Environmental Engineering Research at NOAA/Princeton, Stanford, and UCSD SIO!
+
 <!--
 **DiaBuilds/DiaBuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
